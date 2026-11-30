@@ -1,0 +1,4 @@
+Put the two files from the V5 Kaggle run here:
+  matching_results.tsv (md5 febefcced589c7502081952690cdeee8)
+  candidate_pairs.tsv
+then delete this file.
